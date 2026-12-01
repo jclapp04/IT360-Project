@@ -106,4 +106,6 @@ fte/summarize.py        prompt, chunking and checks on AI findings
 fte/report.py           HTML report
 fte/evaluate.py         review sheet
 samples/                small example logs
+Docs/                   final report and presentation slides (PDFs)
+LICENSE                 MIT license
 ```
